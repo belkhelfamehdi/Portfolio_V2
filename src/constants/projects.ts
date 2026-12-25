@@ -10,6 +10,8 @@ import Project10Img from "../assets/projects/Distriresto.png";
 import Project11Img from "../assets/projects/ParkMEL-Mobile.png";
 import Project12Img from "../assets/projects/Livresto.png";
 import Project13Img from "../assets/projects/dinobot.webp";
+import Project14Img from "../assets/projects/burgercity.webp";
+import Project15Img from "../assets/projects/royalburgercity.webp";
 
 export interface Project {
   id: string;
@@ -131,6 +133,26 @@ export const projects: Project[] = [
     image: Project10Img,
     role: "WordPress Developer",
     link: "https://www.distriresto.fr",
+  },
+  {
+    id: "burger-city-triolo",
+    title: "Burger City Triolo – Online Food Ordering",
+    description:
+      "An online ordering website for Burger City, a burger and homemade chicken restaurant in Villeneuve-d'Ascq. Features a menu organized by category, shopping cart, customer accounts, secure online payment, and local delivery with minimum order amounts per delivery area.",
+    stack: "WordPress, WooCommerce, Elementor, PHP, MySQL",
+    image: Project14Img,
+    role: "FullStack Developer",
+    link: "https://burgercity-triolo.fr",
+  },
+  {
+    id: "royal-burger-city",
+    title: "Royal Burger City – Multi-Location Restaurant Website",
+    description:
+      "A showcase and ordering website for Royal Burger City, a fresh chicken fast-food brand with two restaurants in Lille and Hellemmes. Features a dedicated page per location with embedded online ordering, an online menu, Google Maps integration, contact information, and Progressive Web App support.",
+    stack: "WordPress, Elementor Pro, GloriaFood, PWA, Google Maps",
+    image: Project15Img,
+    role: "FullStack Developer",
+    link: "https://royalburgercity.fr",
   },
 {
     id: "dinobot",
